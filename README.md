@@ -41,36 +41,36 @@
 
 ```
 Sprint_9/
-├── allure-results                  # Allure-отчёты и результаты тестов
-├── assets                          # Директория с ассетами (изображения)
+├── allure-results                   # Allure-отчёты и результаты тестов
+├── assets                           # Директория с ассетами (изображения)
 ├── .github 
 │  └── workflows
-│     └── ci.yml                    # GitHub Actions workflow для CI/CD
+│     └── ci.yml                     # GitHub Actions workflow для CI/CD
 ├── data                            
-│  └── test_data.py                 # Статические тестовые данные (URLs, таймауты, credentials)
+│  └── test_data.py                  # Статические тестовые данные (URLs, таймауты, credentials)
 ├── locators
-│  ├── base_locators.py             # Базовые локаторы страниц (общие элементы)
-│  ├── create_recipe_locators.py    # Локаторы страницы создания рецептов
-│  ├── login_locators.py            # Локаторы страницы логина
-│  └── registration_locators.py     # Локаторы страницы регистрации
+│  ├── base_locators.py              # Базовые локаторы страниц (общие элементы)
+│  ├── create_recipe_locators.py     # Локаторы страницы создания рецептов
+│  ├── login_locators.py             # Локаторы страницы логина
+│  └── registration_locators.py      # Локаторы страницы регистрации
 ├── pages
-│  ├── base_page.py                 # Базовые методы страниц (наследование для всех page objects)
-│  ├── create_recipe_page.py        # Методы страницы создания рецептов
-│  ├── login_page.py                # Методы страницы логина
-│  └── registration_page.py         # Методы страницы регистрации
+│  ├── base_page.py                  # Базовые методы страниц (наследование для всех page objects)
+│  ├── create_recipe_page.py         # Методы страницы создания рецептов
+│  ├── login_page.py                 # Методы страницы логина
+│  └── registration_page.py          # Методы страницы регистрации
 ├── tests
-│  ├── test_create_recipe.py        # Тесты страницы создания рецепта
-│  ├── test_login.py                # Тесты страницы логина
-│  └── test_registration.py         # Тесты страницы регистрации
+│  ├── test_create_recipe.py         # Тесты страницы создания рецепта
+│  ├── test_login.py                 # Тесты страницы логина
+│  └── test_registration.py          # Тесты страницы регистрации
 └── utils
-│  └── test_user.py                 # Вспомогательные функции (генерация тестовых пользователей)
-├── config.json                     # Конфигурация Selenoid (браузеры и версии)
-├── conftest.py                     # Фикстуры pytest и настройки WebDriver
-├── docker-compose.yml              # Docker Compose конфигурация (Selenoid + тесты)
-├── Dockerfile                      # Docker образ для запуска тестов
+│  └── test_user.py                  # Вспомогательные функции (генерация тестовых пользователей)
+├── config.json                      # Конфигурация Selenoid (браузеры и версии)
+├── conftest.py                      # Фикстуры pytest и настройки WebDriver
+├── docker-compose.yml               # Docker Compose конфигурация (Selenoid + тесты)
+├── Dockerfile                       # Docker образ для запуска тестов
 ├── README.md                       
-└── requirements.txt                # Зависимости Python проекта
-
+├── requirements.txt                 # Зависимости Python проекта
+└── Screenshot 2025-09-19 202659.png # Скриншот с пройденным пайплайном
 ```
 
 ### Запуск автотестов
@@ -120,4 +120,5 @@ http://localhost:8081
 
 Тесты автоматически запускаются в GitHub Actions при пуше в ветку `main`. Отчеты доступны во вкладке Actions репозитория.
 
-
+Скриншот с пройденным пайплайном
+![Screenshot 2025-09-19 202659.png](Screenshot%202025-09-19%20202659.png)

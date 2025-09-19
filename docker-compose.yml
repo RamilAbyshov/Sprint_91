@@ -13,7 +13,7 @@ services:
     command: ["-conf", "/etc/selenoid/config.json", "-container-network", "selenoid"]
 
   selenoid-ui:
-    image: "aerokube/selenoid-ui:128"
+    image: "aerokube/selenoid-ui:120"
     container_name: selenoid-ui
     links:
       - selenoid

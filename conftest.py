@@ -19,7 +19,7 @@ def driver():
 
     capabilities = {
         "browserName": "chrome",
-        "browserVersion": "128.0",
+        "browserVersion": "latest",
         "selenoid:options": {
             "enableVideo": False
         }

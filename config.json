@@ -1,8 +1,8 @@
 {
     "chrome": {
-        "default": "latest",
+        "default": "128.0",
         "versions": {
-            "latest": {
+            "128.0": {
                 "image": "selenoid/chrome:120",
                 "port": "4444",
                 "path": "/"
